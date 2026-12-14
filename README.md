@@ -10,7 +10,7 @@ The project is intended for experimentation and further development. It is not a
 
 The application lets a user:
 
-- connect to an ESP32 device over Wi‑Fi
+- connect to an ESP32 c6 mini device over Wi‑Fi
 - record EMG data in real time
 - calculate RMS and MAV values
 - create an automatic reference from rest and activity
@@ -22,7 +22,7 @@ The application lets a user:
 
 ## Features
 
-- Live EMG recording from ESP32 via TCP
+- Live EMG recording from ESP32 c6 mini via TCP
 - Real-time signal plotting in the browser
 - Relative amplitude index based on rest/activity calibration
 - Built-in demo mode for testing without hardware
@@ -83,7 +83,7 @@ This implementation is designed as a prototype and engineering tool, not as a cl
 - Python 3
 - NumPy
 - Optional: Node.js for UI tests
-- ESP32 hardware
+- ESP32 c6 mini 
 - Circuit board
 - 1x INA128
 - 2x LF365N
